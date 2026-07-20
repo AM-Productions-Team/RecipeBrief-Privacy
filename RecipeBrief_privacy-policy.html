@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RecipeBrief Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    color: #222;
+  }
+  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; }
+  .updated { color: #666; font-size: 0.9em; margin-bottom: 2em; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 0.4em; }
+  code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>RecipeBrief Privacy Policy</h1>
+<p class="updated">Last updated: July 2026</p>
+
+<p>RecipeBrief is a Chrome extension that extracts recipe ingredients and instructions from YouTube cooking videos. This page explains what data the extension handles and how.</p>
+
+<h2>What data RecipeBrief accesses</h2>
+<p>When you click RecipeBrief on a YouTube cooking video, the extension reads:</p>
+<ul>
+  <li>The video's title, description, and transcript (if available)</li>
+  <li>The URL of any recipe website linked in the video description, and that page's content — used to pull structured ingredient and instruction data directly from the source</li>
+</ul>
+<p>RecipeBrief only accesses this data at the moment you actively trigger an extraction. It does not run in the background, and it does not read or track any other browsing activity.</p>
+
+<h2>Where that data goes</h2>
+<p>The video/page content described above is sent to RecipeBrief's backend server (hosted on Vercel), which forwards it to Google's Gemini API to extract the recipe. The extracted result is returned to your browser. No data is retained on the server after the request completes.</p>
+
+<h2>What's stored on your device</h2>
+<p>Extracted recipes you choose to save are stored locally in your browser using Chrome's built-in <code>chrome.storage.local</code>. This data lives only on your device — it is never uploaded, synced, or shared, and it is deleted if you remove the extension.</p>
+
+<h2>What RecipeBrief does not do</h2>
+<ul>
+  <li>No account or sign-up is required</li>
+  <li>No personal information, health information, financial information, or authentication credentials are collected</li>
+  <li>Data is never sold or shared with third parties</li>
+  <li>Data is never used for advertising or unrelated purposes</li>
+</ul>
+
+<h2>Third-party services</h2>
+<p>RecipeBrief's backend uses Google's Gemini API solely to process video/page content into a structured recipe. No other third-party services receive your data.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this same URL with a revised date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to help@amproductions.site.</p>
+
+</body>
+</html>
